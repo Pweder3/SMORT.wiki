@@ -10,7 +10,7 @@
 
 # [wiki Dump](https://en.wikipedia.org/wiki/Projectile_motion)
   - Maximum horrizontal distance formula
--  $$ d = \frac{v^2 \cos(\theta)}{g} \left( v \sin{\theta} +  \sqrt{ v^2 \sin^2({\theta}) +2gy_{0} } \right)$$
+-  $$d = \frac{v^2 \cos(\theta)}{g} \left( v \sin{\theta} +  \sqrt{ v^2 \sin^2({\theta}) +2gy_{0} } \right)$$
   
   
   
