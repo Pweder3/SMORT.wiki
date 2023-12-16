@@ -18,6 +18,7 @@ The idea is to make iteration easier that every part can be changed and tested s
 
 ## Nose cone
 Could use a spike and a spring to hinder the 
+
 <img src= "Images/Diagrams/Untitled-2023-11-28-1409.png" width = 300> 
 
 ## Body
