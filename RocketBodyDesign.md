@@ -27,7 +27,6 @@ Could use a spike and a spring to hinder the
 ## Fins 
 
 - Ring with fins inside of it 
-![Fins](https://github.com/Pweder69/SMORT/blob/main/Images/Planning/SMORT%20Fins.png)
 
 ## RocketHolder/Engine
 
