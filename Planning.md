@@ -14,7 +14,7 @@ The launch system has several possible designs. The main mode used right now is 
 
 
 - external 9v to power an interal launcher 
-<img src="Images/Diagrams/Launch diagram.png" width =200>
+<img src="https://github.com/Pweder69/SMORT/blob/main/docs/Images/Diagrams/Launch%20diagram.png" width =200>
 
 - Heated resisistor to ignite rocket motor
 - primers
@@ -27,7 +27,7 @@ The body isnt really compicated it just contains all of the electronics and pote
 ## Nose Cone
 The nose cone is a part that will be deisgned to absorbe all of the shock it will contain a spring and a pin that will absorbe the brunt of the landing shock. (it will not be filled with any explosive compound). 
 
-<img src= "Images/Diagrams/Untitled-2023-11-28-1409.png" width = 300> 
+<img src= "https://github.com/Pweder69/SMORT/blob/main/docs/Images/Diagrams/Untitled-2023-11-28-1409.png" width = 300> 
 
 
 ## Targeting System
